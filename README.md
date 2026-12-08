@@ -1,5 +1,5 @@
 # Simple Climate Card
-A custom card for [Home Assistant](https://www.home-assistant.io/) to control simple climate devices
+A custom card for [Home Assistant](https://www.home-assistant.io/) to control multiple simple climate and fan devices.
 
 ## How to Install
 1. Open the "Marketplace" from Home Assistant Settings.
